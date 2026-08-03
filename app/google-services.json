@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "132443174389",
+    "project_id": "studymaterevisi",
+    "storage_bucket": "studymaterevisi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132443174389:android:fab9befb894820c4cc9cbc",
+        "android_client_info": {
+          "package_name": "com.studymate.revisi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyCKtp3i_5kBo24Gl--r3iAeL6eTy0Qtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132443174389:android:e331759e9cdf12b1cc9cbc",
+        "android_client_info": {
+          "package_name": "com.studymaterevisi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyCKtp3i_5kBo24Gl--r3iAeL6eTy0Qtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

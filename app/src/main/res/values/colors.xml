@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Midnight Palette - Final Visibility Polish -->
+    <color name="primary">#818CF8</color>
+    <color name="primary_variant">#6366F1</color>
+    <color name="secondary">#34D399</color>
+
+    <!-- Background Gradient Colors -->
+    <color name="bg_gradient_start">#1E1B4B</color>
+    <color name="bg_gradient_center">#0F172A</color>
+    <color name="bg_gradient_end">#020617</color>
+
+    <!-- Surfaces & Cards -->
+    <color name="surface">#1E293B</color>
+    <color name="surface_variant">#334155</color>
+
+    <!-- Input Field Colors -->
+    <color name="input_bg">#0F172A</color>
+    <color name="input_stroke">#475569</color>
+    <color name="input_stroke_focus">#818CF8</color>
+
+    <!-- Text Colors - ULTRA HIGH CONTRAST -->
+    <color name="text_primary">#FFFFFF</color> <!-- Pure White for typing -->
+    <color name="text_secondary">#E2E8F0</color> <!-- Light Gray for sub-info -->
+    <color name="text_hint">#CBD5E1</color>    <!-- BRIGHT Gray/White for hints (Fixed visibility) -->
+
+    <!-- Functional -->
+    <color name="error">#FB7185</color>
+    <color name="success">#34D399</color>
+
+    <!-- Compatibility -->
+    <color name="background">#0F172A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+</resources>
